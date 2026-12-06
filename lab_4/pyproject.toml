@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lipo-perceptron-lab"
+version = "0.1.0"
+description = "Lipophilicity laboratory 4"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ['numpy', 'matplotlib', 'scikit-learn']
+
+[tool.setuptools]
+packages = ["lipo_perceptron"]

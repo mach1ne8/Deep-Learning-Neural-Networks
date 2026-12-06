@@ -1,0 +1,83 @@
+substance,split
+Acetamide,test
+Acetanilide,train
+Acetazolamide,test
+Acetic acid,train
+Acetohexamide,test
+Acetone,train
+Acetophenone,train
+Amprenavir,train
+Aniline,train
+Anisole,train
+Apricoxib,train
+Benzaldehyde,train
+Benzene,train
+Benzoic acid ,train
+Benzophenone,train
+Benzothiazole,train
+Bosentan,train
+Brinzolamide,train
+Bromobenzene,test
+Bumetanide,train
+Butanedione,train
+Carbutamide,train
+Celecoxib,train
+Chlorobenzene,train
+Chlorpropamide,test
+Chlorthalidone,train
+Dapsone,test
+Darunavir,test
+Delavirdine,train
+Diethyl ether,test
+Diethyl thioether,train
+Dioxane,train
+Diphenyl sulfone,train
+Diphenyl sulfoxide,test
+DMSO,train
+Dofetilide,train
+Dronedarone,train
+Ethanol ,train
+Ethanolamine,train
+Ethoxzolamide,train
+Ethylamine,test
+Fluorobenzene,train
+Fosamprenavir,test
+Furan,train
+Glimepiride,train
+Glipizide,train
+Gliquidone,train
+Glyburide,train
+Glycopyramide,train
+Hydrochlorothiazide,train
+Ibutilide,train
+Indapamide,train
+Mefruside,test
+Metolazone,train
+Oxetane,train
+Paritaprevir,train
+Phenol ,test
+Probenecid,train
+Simeprevir,train
+Sulfacetamide,test
+Sulfadiazine,train
+Sulfadimethoxine,test
+Sulfadimidine,test
+Sulfadoxine,test
+Sulfamethoxazole,train
+Sulfamethoxydiazine,train
+Sulfamethoxypyridazine,train
+Sulfametopyrazine,train
+Sulfamoxole,train
+Sulfanilamide,train
+Sulfasalazine,train
+Sulfisomidine,train
+Sumatriptan,train
+Tamsulosin,train
+Tetrahydrothiophene,train
+THF,train
+Thiophene,train
+Tipranavir,train
+Tolazamide,train
+Tolbutamide,train
+Xipamide,train
+Zonisamide,train
