@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "random-matrices-lab"
+version = "0.1.0"
+description = "Исследование свойств случайных матриц"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.6"]
+
+[tool.setuptools]
+packages = ["random_matrices"]
