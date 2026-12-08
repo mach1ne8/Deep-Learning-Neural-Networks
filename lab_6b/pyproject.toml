@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gradient-lab"
+version = "0.1.0"
+description = "Градиентный спуск и его модификации"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib"]
+
+[tool.setuptools]
+packages = ["gradient_lab"]
